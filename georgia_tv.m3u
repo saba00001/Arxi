@@ -1,0 +1,193 @@
+#EXTM3U x-tvg-url=""
+
+#EXTINF:-1 tvg-id="1" tvg-name="პირველი არხი HD" tvg-logo="https://static.mar.tv/logos/320/1.png" group-title="საქართველო",პირველი არხი HD
+https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8
+
+#EXTINF:-1 tvg-id="2" tvg-name="Imedi TV (1080p)" tvg-logo="" group-title="საქართველო",იმედი
+https://tv.cdn.xsg.ge/imedihd/index.m3u8
+
+#EXTINF:-1 tvg-id="4" tvg-name="რუსთავი 2" tvg-logo="https://static.mar.tv/logos/320/4.png" group-title="საქართველო",რუსთავი 2
+https://live4.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/4rd/index.m3u8
+
+#EXTINF:-1 tvg-id="5" tvg-name="მაესტრო" tvg-logo="https://static.mar.tv/logos/320/5.png" group-title="საქართველო",მაესტრო
+https://live2.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/5e/index.m3u8
+
+#EXTINF:-1 tvg-id="6" tvg-name="კავკასია" tvg-logo="https://static.mar.tv/logos/320/6.png" group-title="საქართველო",კავკასია
+https://live2.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/6e/index.m3u8
+
+#EXTINF:-1 tvg-id="7" tvg-name="ობიექტივი" tvg-logo="https://static.mar.tv/logos/320/7.png" group-title="საქართველო",ობიექტივი
+https://live2.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/7m/index.m3u8
+
+#EXTINF:-1 tvg-id="8" tvg-name="TV პირველი HD" tvg-logo="https://static.mar.tv/logos/320/8.png" group-title="საქართველო",TV პირველი HD
+https://live2.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/8hd/index.m3u8
+
+#EXTINF:-1 tvg-id="9" tvg-name="ერთსულოვნება HD" tvg-logo="https://static.mar.tv/logos/320/9.png" group-title="საქართველო",ერთსულოვნება HD
+https://live2.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/9sd/index.m3u8
+
+#EXTINF:-1 tvg-id="10" tvg-name="BMG" tvg-logo="https://static.mar.tv/logos/320/10.png" group-title="საქართველო",BMG
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/bmg/index.m3u8
+
+#EXTINF:-1 tvg-id="11" tvg-name="TVC" tvg-logo="https://static.mar.tv/logos/320/11.png" group-title="საქართველო",TVC
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/axalicomedi/index.m3u8
+
+#EXTINF:-1 tvg-id="12" tvg-name="მარაო HD" tvg-logo="https://static.mar.tv/logos/320/12.png" group-title="საქართველო",მარაო HD
+https://live2.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/12sd/index.m3u8
+
+#EXTINF:-1 tvg-id="13" tvg-name="GDS TV HD" tvg-logo="https://static.mar.tv/logos/320/13.png" group-title="საქართველო",GDS TV HD
+https://live1.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/13sd/index.m3u8
+
+#EXTINF:-1 tvg-id="14" tvg-name="კომედი არხი" tvg-logo="https://static.mar.tv/logos/320/14.png" group-title="საქართველო",კომედი არხი
+https://live4.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/14rd/index.m3u8
+
+#EXTINF:-1 tvg-id="15" tvg-name="აფხაზეთის ხმა HD" tvg-logo="https://static.mar.tv/logos/320/15.png" group-title="საქართველო",აფხაზეთის ხმა HD
+https://live5.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/15/index.m3u8
+
+#EXTINF:-1 tvg-id="16" tvg-name="BBB HD" tvg-logo="https://static.mar.tv/logos/320/16.png" group-title="საქართველო",BBB HD
+https://live2.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/16sd/index.m3u8
+
+#EXTINF:-1 tvg-id="17" tvg-name="ენკი-ბენკი" tvg-logo="https://static.mar.tv/logos/320/17.png" group-title="საქართველო",ენკი-ბენკი
+https://live2.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/17e/index.m3u8
+
+#EXTINF:-1 tvg-id="18" tvg-name="EURONEWS GEORGIA HD" tvg-logo="https://static.mar.tv/logos/320/18.png" group-title="საქართველო",EURONEWS GEORGIA HD
+https://live2.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/18sd/index.m3u8
+
+#EXTINF:-1 tvg-id="19" tvg-name="აჭარა HD" tvg-logo="https://static.mar.tv/logos/320/19.png" group-title="საქართველო",აჭარა HD
+https://live2.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/19rd/index.m3u8
+
+#EXTINF:-1 tvg-id="20" tvg-name="რიონი" tvg-logo="https://static.mar.tv/logos/320/20.png" group-title="საქართველო",რიონი
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/20rionn/index.m3u8
+
+#EXTINF:-1 tvg-id="21" tvg-name="გირჩი TV" tvg-logo="https://static.mar.tv/logos/320/21.png" group-title="საქართველო",გირჩი TV
+https://live5.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/21/index.m3u8
+
+#EXTINF:-1 tvg-id="24" tvg-name="TV 4" tvg-logo="https://static.mar.tv/logos/320/24.png" group-title="საქართველო",TV 4
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/24tw4/index.m3u8
+
+#EXTINF:-1 tvg-id="25" tvg-name="თრიალეთი HD" tvg-logo="https://static.mar.tv/logos/320/25.png" group-title="საქართველო",თრიალეთი HD
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/trialleti/index.m3u8
+
+#EXTINF:-1 tvg-id="26" tvg-name="ფორმულა HD" tvg-logo="https://static.mar.tv/logos/320/26.png" group-title="საქართველო",ფორმულა HD
+https://live2.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/26srd/index.m3u8
+
+#EXTINF:-1 tvg-id="27" tvg-name="დარდიმანდი" tvg-logo="https://static.mar.tv/logos/320/27.png" group-title="საქართველო",დარდიმანდი
+https://live5.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/27/index.m3u8
+
+#EXTINF:-1 tvg-id="28" tvg-name="აგრო TV" tvg-logo="https://static.mar.tv/logos/320/28.png" group-title="საქართველო",აგრო TV
+https://live5.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/28/index.m3u8
+
+#EXTINF:-1 tvg-id="29" tvg-name="სამეფო არხი HD" tvg-logo="https://static.mar.tv/logos/320/29.png" group-title="საქართველო",სამეფო არხი HD
+https://live5.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/29/index.m3u8
+
+#EXTINF:-1 tvg-id="30" tvg-name="პალიტრა TV" tvg-logo="https://static.mar.tv/logos/320/30.png" group-title="საქართველო",პალიტრა TV
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/30pal/index.m3u8
+
+#EXTINF:-1 tvg-id="31" tvg-name="პოს TV HD" tvg-logo="https://static.mar.tv/logos/320/31.png" group-title="საქართველო",პოს TV HD
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/postvw/index.m3u8
+
+#EXTINF:-1 tvg-id="32" tvg-name="მეგა TV" tvg-logo="https://static.mar.tv/logos/320/32.png" group-title="საქართველო",მეგა TV
+https://live4.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/32st/index.m3u8
+
+#EXTINF:-1 tvg-id="33" tvg-name="ქართული არხი" tvg-logo="https://static.mar.tv/logos/320/33.png" group-title="საქართველო",ქართული არხი
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/33qart/index.m3u8
+
+#EXTINF:-1 tvg-id="34" tvg-name="Music Box (საქართველო)" tvg-logo="https://static.mar.tv/logos/320/34.png" group-title="მუსიკა",Music Box (საქართველო)
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/34musge/index.m3u8
+
+#EXTINF:-1 tvg-id="35" tvg-name="სტერეო პლიუსი" tvg-logo="https://static.mar.tv/logos/320/35.png" group-title="მუსიკა",სტერეო პლიუსი
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/35m/index.m3u8
+
+#EXTINF:-1 tvg-id="36" tvg-name="მთავარი არხი" tvg-logo="https://static.mar.tv/logos/320/36.png" group-title="საქართველო",მთავარი არხი
+https://live20.bozztv.com/dvrfl05/gin-mtavariarxi/index.m3u8
+
+#EXTINF:-1 tvg-id="37" tvg-name="მარნეული" tvg-logo="https://static.mar.tv/logos/320/37.png" group-title="საქართველო",მარნეული
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/37marn/index.m3u8
+
+#EXTINF:-1 tvg-id="38" tvg-name="ახალი ფორმულა" tvg-logo="https://static.mar.tv/logos/320/38.png" group-title="საქართველო",ახალი ფორმულა
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/axaliformla/index.m3u8
+
+#EXTINF:-1 tvg-id="41" tvg-name="TV12-აჭარა" tvg-logo="https://static.mar.tv/logos/320/41.png" group-title="საქართველო",TV12-აჭარა
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/tv12/index.m3u8
+
+#EXTINF:-1 tvg-id="42" tvg-name="გურია TV" tvg-logo="https://static.mar.tv/logos/320/42.png" group-title="საქართველო",გურია TV
+https://live5.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/42/index.m3u8
+
+#EXTINF:-1 tvg-id="43" tvg-name="იმერვიზია" tvg-logo="https://static.mar.tv/logos/320/43.png" group-title="საქართველო",იმერვიზია
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/imervizia/index.m3u8
+
+#EXTINF:-1 tvg-id="44" tvg-name="დია TV" tvg-logo="https://static.mar.tv/logos/320/44.png" group-title="საქართველო",დია TV
+https://live4.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/dia/index.m3u8
+
+#EXTINF:-1 tvg-id="45" tvg-name="ჩვენი არხი" tvg-logo="https://static.mar.tv/logos/320/45.png" group-title="საქართველო",ჩვენი არხი
+https://live3.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/45rd/index.m3u8
+
+#EXTINF:-1 tvg-id="46" tvg-name="ბათუმი TV" tvg-logo="https://static.mar.tv/logos/320/46.png" group-title="საქართველო",ბათუმი TV
+https://live5.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/46/index.m3u8
+
+#EXTINF:-1 tvg-id="47" tvg-name="რჩეული" tvg-logo="https://static.mar.tv/logos/320/47.png" group-title="საქართველო",რჩეული
+https://live5.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/47/index.m3u8
+
+#EXTINF:-1 tvg-id="48" tvg-name="გურჯაანი TV" tvg-logo="https://static.mar.tv/logos/320/48.png" group-title="საქართველო",გურჯაანი TV
+https://live4.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/48m/index.m3u8
+
+#EXTINF:-1 tvg-id="49" tvg-name="მოლი TV" tvg-logo="https://static.mar.tv/logos/320/49.png" group-title="საქართველო",მოლი TV
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/mollltv/index.m3u8
+
+#EXTINF:-1 tvg-id="50" tvg-name="მეხუთე არხი" tvg-logo="https://static.mar.tv/logos/320/50.png" group-title="საქართველო",მეხუთე არხი
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/50/index.m3u8
+
+#EXTINF:-1 tvg-id="52" tvg-name="ARTv" tvg-logo="https://static.mar.tv/logos/320/52.png" group-title="საქართველო",ARTv
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/tafutv/index.m3u8
+
+#EXTINF:-1 tvg-id="56" tvg-name="meteo24" tvg-logo="https://static.mar.tv/logos/320/56.png" group-title="საქართველო",meteo24
+https://live5.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/56/index.m3u8
+
+#EXTINF:-1 tvg-id="57" tvg-name="ჯორჯიან თაიმსი" tvg-logo="https://static.mar.tv/logos/320/57.png" group-title="საქართველო",ჯორჯიან თაიმსი
+https://live5.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/57/index.m3u8
+
+#EXTINF:-1 tvg-id="155" tvg-name="SILK უნივერსალი" tvg-logo="https://static.mar.tv/logos/320/155.png" group-title="საქართველო",SILK უნივერსალი
+https://live2.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/silkuwow/index.m3u8
+
+#EXTINF:-1 tvg-id="160" tvg-name="რაგბი TV HD" tvg-logo="https://static.mar.tv/logos/320/160.png" group-title="სპორტი",რაგბი TV HD
+https://live4.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/160m/index.m3u8
+
+#EXTINF:-1 tvg-id="161" tvg-name="GMS" tvg-logo="https://static.mar.tv/logos/320/161.png" group-title="სპორტი",GMS
+https://live5.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/161/index.m3u8
+
+#EXTINF:-1 tvg-id="162" tvg-name="პირველი არხი სპორტი" tvg-logo="https://static.mar.tv/logos/320/162.png" group-title="სპორტი",პირველი არხი სპორტი
+https://live2.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/1sport/index.m3u8
+
+#EXTINF:-1 tvg-id="600" tvg-name="სმარტნეტი - Electronic Music" tvg-logo="https://static.mar.tv/logos/320/600.png" group-title="მუსიკა",სმარტნეტი - Electronic Music
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/radioelectronic/index.m3u8
+
+#EXTINF:-1 tvg-id="601" tvg-name="სმარტნეტი - Pop Music" tvg-logo="https://static.mar.tv/logos/320/601.png" group-title="მუსიკა",სმარტნეტი - Pop Music
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/radiopop/index.m3u8
+
+#EXTINF:-1 tvg-id="602" tvg-name="სმარტნეტი - Classical Music" tvg-logo="https://static.mar.tv/logos/320/602.png" group-title="მუსიკა",სმარტნეტი - Classical Music
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/radioclassic/index.m3u8
+
+#EXTINF:-1 tvg-id="603" tvg-name="სმარტნეტი - Jazz Music" tvg-logo="https://static.mar.tv/logos/320/603.png" group-title="მუსიკა",სმარტნეტი - Jazz Music
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/radiojazz/index.m3u8
+
+#EXTINF:-1 tvg-id="604" tvg-name="სმარტნეტი - Relax Music" tvg-logo="https://static.mar.tv/logos/320/604.png" group-title="მუსიკა",სმარტნეტი - Relax Music
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/radiorelax/index.m3u8
+
+#EXTINF:-1 tvg-id="605" tvg-name="სმარტნეტი - Rock Music" tvg-logo="https://static.mar.tv/logos/320/605.png" group-title="მუსიკა",სმარტნეტი - Rock Music
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/radiorock/index.m3u8
+
+#EXTINF:-1 tvg-id="992" tvg-name="აია TV" tvg-logo="https://static.mar.tv/logos/320/992.png" group-title="საქართველო",აია TV
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/aia/index.m3u8
+
+#EXTINF:-1 tvg-id="994" tvg-name="ბათუმი 2" tvg-logo="https://static.mar.tv/logos/320/994.png" group-title="საქართველო",ბათუმი 2
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/batumitv2/index.m3u8
+
+#EXTINF:-1 tvg-id="995" tvg-name="პულსი TV" tvg-logo="https://static.mar.tv/logos/320/995.png" group-title="საქართველო",პულსი TV
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/pulsitv/index.m3u8
+
+#EXTINF:-1 tvg-id="997" tvg-name="პარლამენტი" tvg-logo="https://static.mar.tv/logos/320/997.png" group-title="საქართველო",პარლამენტი
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/parlament/index.m3u8
+
+#EXTINF:-1 tvg-id="998" tvg-name="ეგრისი TV" tvg-logo="https://static.mar.tv/logos/320/998.png" group-title="საქართველო",ეგრისი TV
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/egrisi/index.m3u8
+
+#EXTINF:-1 tvg-id="999" tvg-name="მზე" tvg-logo="https://static.mar.tv/logos/320/999.png" group-title="საქართველო",მზე
+https://live6.mar.tv/f3f6931b894681c46c51779e91b415d201de9c5c7f7e843c1381785e36ddbeef/mze/index.m3u8
